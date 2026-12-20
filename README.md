@@ -189,13 +189,13 @@ Expense management system with analytics, reports, and financial insights.
 <div align="center">
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#78](https://github.com/dhananjay-nautiyal/music/pull/78) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
-2. 💪 Opened PR [#78](https://github.com/dhananjay-nautiyal/music/pull/78) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
-3. 🎉 Merged PR [#77](https://github.com/dhananjay-nautiyal/music/pull/77) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
-4. 💪 Opened PR [#77](https://github.com/dhananjay-nautiyal/music/pull/77) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
-5. 🎉 Merged PR [#76](https://github.com/dhananjay-nautiyal/music/pull/76) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
-6. 💪 Opened PR [#76](https://github.com/dhananjay-nautiyal/music/pull/76) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
-7. ❌ Closed PR [#74](https://github.com/dhananjay-nautiyal/music/pull/74) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
+1. 🚀 Published release [Neon Spiral Drop v1.0.1 - APK with real AdMob IDs](https://github.com/dhananjay-nautiyal/Neon-Spiral-Drop/releases/tag/v1.0.1) in [dhananjay-nautiyal/Neon-Spiral-Drop](https://github.com/dhananjay-nautiyal/Neon-Spiral-Drop)
+2. 🚀 Published release [Neon Spiral Drop v1.0.0 - APK (test build) + Playgama zip](https://github.com/dhananjay-nautiyal/Neon-Spiral-Drop/releases/tag/v1.0.0) in [dhananjay-nautiyal/Neon-Spiral-Drop](https://github.com/dhananjay-nautiyal/Neon-Spiral-Drop)
+3. 🎉 Merged PR [#78](https://github.com/dhananjay-nautiyal/music/pull/78) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
+4. 💪 Opened PR [#78](https://github.com/dhananjay-nautiyal/music/pull/78) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
+5. 🎉 Merged PR [#77](https://github.com/dhananjay-nautiyal/music/pull/77) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
+6. 💪 Opened PR [#77](https://github.com/dhananjay-nautiyal/music/pull/77) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
+7. 🎉 Merged PR [#76](https://github.com/dhananjay-nautiyal/music/pull/76) in [dhananjay-nautiyal/music](https://github.com/dhananjay-nautiyal/music)
 <!--END_SECTION:activity-->
 
 </div>
